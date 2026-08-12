@@ -1,0 +1,54 @@
+[
+  {
+    "id": "4ce29776-aa7e-4582-9f68-a93bbee56c91",
+    "name": "Tập đoàn FPT",
+    "status": "ACCEPTED",
+    "amount": 1.0E8,
+    "condition": "GPA \u003e\u003d 3.2, chuyên ngành CNTT",
+    "description": "Ưu tiên sinh viên năm 3, 4 có định hướng startup.",
+    "contactInfo": {
+      "phone": "0243 795 1234",
+      "email": "scholarship@fpt.com",
+      "bank": "FPT Bank 001122334455"
+    }
+  },
+  {
+    "id": "56e8cf4a-15b7-44db-9f87-c9fd7e819a9c",
+    "name": "Quỹ Vingroup",
+    "status": "ACCEPTED",
+    "amount": 2.0E8,
+    "condition": "GPA \u003e\u003d 3.5, tham gia nghiên cứu khoa học",
+    "description": "Học bổng toàn phần cho sinh viên xuất sắc.",
+    "contactInfo": {
+      "phone": "0243 974 5678",
+      "email": "vinfuture@vingroup.net",
+      "bank": "Vietcombank 9988776655"
+    }
+  },
+  {
+    "id": "33b6ba87-ca6c-4ffa-9838-4acc904adae8",
+    "name": "Công ty Viettel",
+    "status": "PENDING",
+    "amount": 5.0E7,
+    "condition": "Sinh viên ngành Điện tử - Viễn thông",
+    "description": "Hỗ trợ sinh viên nghèo vượt khó.",
+    "contactInfo": {
+      "phone": "1800 1234",
+      "email": "csr@viettel.com.vn",
+      "bank": "MB Bank 5544332211"
+    }
+  },
+  {
+    "id": "f206eff9-14a6-47a0-8329-ed8ec27b753c",
+    "name": "Ông Nguyễn Hải Đăng",
+    "status": "PENDING",
+    "amount": 3.0E7,
+    "condition": "GPA \u003e\u003d 3.0, hoàn cảnh khó khăn",
+    "description": "Cá nhân tài trợ theo tâm nguyện.",
+    "contactInfo": {
+      "phone": "0912 345 678",
+      "email": "haidang@gmail.com",
+      "bank": "Techcombank 1234567890"
+    }
+  }
+]

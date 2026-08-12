@@ -1,0 +1,42 @@
+[
+  {
+    "id": "FVWT9OJ3",
+    "type": "INCOME",
+    "sender": "Tập đoàn FPT",
+    "receiver": "Quỹ Học Bổng Thanh Bình",
+    "senderAccount": "FPT Bank 001122334455",
+    "receiverAccount": "Tài khoản chính của Quỹ",
+    "amount": 1.0E8,
+    "timestamp": 1782094364948
+  },
+  {
+    "id": "VJPXSOA8",
+    "type": "INCOME",
+    "sender": "Quỹ Vingroup",
+    "receiver": "Quỹ Học Bổng Thanh Bình",
+    "senderAccount": "Vietcombank 9988776655",
+    "receiverAccount": "Tài khoản chính của Quỹ",
+    "amount": 2.0E8,
+    "timestamp": 1782094364957
+  },
+  {
+    "id": "AJ1AHU35",
+    "type": "OUTCOME",
+    "sender": "Quỹ Học Bổng Thanh Bình",
+    "receiver": "Nguyễn Văn An",
+    "senderAccount": "Tài khoản chính của Quỹ",
+    "receiverAccount": "Vietcombank 1111222233334444",
+    "amount": 1.0E7,
+    "timestamp": 1782094364969
+  },
+  {
+    "id": "HT0GBDBA",
+    "type": "OUTCOME",
+    "sender": "Quỹ Học Bổng Thanh Bình",
+    "receiver": "Nguyễn Văn An",
+    "senderAccount": "Tài khoản chính của Quỹ",
+    "receiverAccount": "Vietcombank 1111222233334444",
+    "amount": 5000000.0,
+    "timestamp": 1782094364972
+  }
+]

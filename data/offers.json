@@ -1,0 +1,104 @@
+[
+  {
+    "id": "09f87ee9-d540-4eef-9812-0ba94c95b9f0",
+    "studentId": "20220001",
+    "name": "Nguyễn Văn An",
+    "status": "ACCEPTED",
+    "classId": "CNTT-K64",
+    "gpa": 3.85,
+    "conduct": 92,
+    "rewards": "Giải Nhất HSG Quốc gia Tin học",
+    "description": "Gia đình khó khăn, mong nhận hỗ trợ để tập trung học tập.",
+    "amountRequested": 1.0E7,
+    "contactInfo": {
+      "phone": "0901 234 567",
+      "email": "vanan@st.ptit.edu.vn",
+      "bank": "Vietcombank 1111222233334444"
+    }
+  },
+  {
+    "id": "41276555-5b4f-4043-83d1-c83eebd73faf",
+    "studentId": "20220001",
+    "name": "Nguyễn Văn An",
+    "status": "ACCEPTED",
+    "classId": "CNTT-K64",
+    "gpa": 3.85,
+    "conduct": 92,
+    "rewards": "Giải Nhất HSG Quốc gia Tin học",
+    "description": "Đơn xin học bổng bổ sung học kỳ 2.",
+    "amountRequested": 5000000.0,
+    "contactInfo": {
+      "phone": "0901 234 567",
+      "email": "vanan@st.ptit.edu.vn",
+      "bank": "Vietcombank 1111222233334444"
+    }
+  },
+  {
+    "id": "00704e70-168a-4328-b2ca-6c3c62637a12",
+    "studentId": "20210045",
+    "name": "Trần Thị Bảo Châu",
+    "status": "PENDING",
+    "classId": "QTKD-K63",
+    "gpa": 3.72,
+    "conduct": 88,
+    "rewards": "Giải Ba Olympic Kinh tế",
+    "description": "Sinh viên năm 4, cần hỗ trợ để hoàn thành khóa luận tốt nghiệp.",
+    "amountRequested": 8000000.0,
+    "contactInfo": {
+      "phone": "0912 876 543",
+      "email": "baochau@st.ueh.edu.vn",
+      "bank": "BIDV 2222333344445555"
+    }
+  },
+  {
+    "id": "de450bba-3e4c-455b-b677-e518369c4e07",
+    "studentId": "20230112",
+    "name": "Lê Hoàng Minh",
+    "status": "PENDING",
+    "classId": "KTPM-K65",
+    "gpa": 3.55,
+    "conduct": 85,
+    "rewards": "",
+    "description": "Gia đình đông con, bố mẹ làm nông. Điểm GPA ổn định từ năm nhất.",
+    "amountRequested": 7500000.0,
+    "contactInfo": {
+      "phone": "0978 111 222",
+      "email": "hminh@st.hust.edu.vn",
+      "bank": "Agribank 3333444455556666"
+    }
+  },
+  {
+    "id": "e913ca38-28e4-4f95-8c3c-ba27230a2adb",
+    "studentId": "20220078",
+    "name": "Phạm Ngọc Yến",
+    "status": "PENDING",
+    "classId": "KHMT-K64",
+    "gpa": 3.9,
+    "conduct": 95,
+    "rewards": "Top 10 ICPC Asia HCM, Giải Khuyến khích Olympic Toán",
+    "description": "Thành tích xuất sắc, mong nhận học bổng khuyến học.",
+    "amountRequested": 1.2E7,
+    "contactInfo": {
+      "phone": "0869 333 444",
+      "email": "ngocyen@st.uit.edu.vn",
+      "bank": "Sacombank 4444555566667777"
+    }
+  },
+  {
+    "id": "3c311566-6327-4e1c-b318-dd08487e7d6d",
+    "studentId": "20220080",
+    "name": "Đào Đức An",
+    "status": "PENDING",
+    "classId": "CNTT-K67",
+    "gpa": 3.9,
+    "conduct": 100,
+    "rewards": "Top 10 ICPC Asia Hà Nội, Giải Nhất Olympic Toán, Đập tung nóc đỉnh Olympia",
+    "description": "Thành tích học tập của em quá đẳng cấp, mong nhận tất cả học bổng của trường.",
+    "amountRequested": 1.2E7,
+    "contactInfo": {
+      "phone": "0869 333 444",
+      "email": "anlevimatny@st.tlu.edu.vn",
+      "bank": "Sacombank 4444555566667777"
+    }
+  }
+]
